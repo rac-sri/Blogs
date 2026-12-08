@@ -206,7 +206,7 @@ A secure curve needs three things: math with no shortcuts, a design that makes t
 
 Blockchains took "don't trust a central authority" and applied it to their own foundations. If you can't explain a constant, don't build a trillion-dollar system on it. December added the second half: even when you can explain every constant, leave yourself some margin.
 
-I'm still learning this, so corrections are very welcome. If you want to try it yourself, the two exercises below take about ten minutes.
+If you want to try it yourself, the two exercises below take about ten minutes.
 
 ## Try it yourself
 
